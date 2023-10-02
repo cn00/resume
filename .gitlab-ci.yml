@@ -1,12 +1,16 @@
-image: ruby:latest
 
 # variables:
 #   JEKYLL_ENV: production
 
 pages:
+  image: ruby:latest
   script:
-  - bundle install
-  - bundle exec jekyll build -d public
+  # - bundle install
+  # - bundle exec jekyll build -d public
+  - gem install asciidoctor
+  - mkdir -p public
+  - asciidoctor 
+  - mv *.html public/
   artifacts:
     paths:
     - public
