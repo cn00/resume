@@ -10,7 +10,7 @@ pages:
   - gem install asciidoctor
   - mkdir -p public
   - asciidoctor *.adoc
-  - mv *.html public/
+  - mv *.html img public/
   artifacts:
     paths:
     - public
