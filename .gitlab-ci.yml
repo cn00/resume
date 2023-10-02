@@ -9,7 +9,7 @@ pages:
   # - bundle exec jekyll build -d public
   - gem install asciidoctor
   - mkdir -p public
-  - asciidoctor 
+  - asciidoctor *.adoc
   - mv *.html public/
   artifacts:
     paths:
