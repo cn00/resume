@@ -4,3 +4,4 @@ version: 2.5
 prerelease: -beta.1
 nav:
 - index.adoc
+- com/*.adoc

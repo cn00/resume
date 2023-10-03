@@ -2,7 +2,7 @@
 == 基本信息
 - 冷海军, 男, 1989
 - 华东师范大学, 教育技术学专业, 本科, 理学学士
-- 18158341378, cool_navy@qq.com,
+- 手机: 18158341378, 邮箱: cool_navy@qq.com,
   https://github.com/cn00[Github] / https://gitlab.com/cn00[Gitlab] / https://gitee.com/cnoo[码云]
 - 9年移动游戏开发, `Android`/`iOS`/`Linux`/`C++`/`C#`/`Lua`/`java`/`go`/`cocos2d`/`Unity3D`
 // http://www.kulemi.com/15223[魔法少女小圆(酷乐米)]

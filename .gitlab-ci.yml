@@ -9,8 +9,9 @@ pages:
   # - bundle exec jekyll build -d public
   - gem install asciidoctor
   - mkdir -p public
-  - asciidoctor *.adoc
-  - mv *.html img public/
+  - mv img public/
+  - cd public
+  - find .. -name "*.adoc" | xargs asciidoctor -D $PWD -R $PWD/../ 
   artifacts:
     paths:
     - public

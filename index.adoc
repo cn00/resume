@@ -2,7 +2,7 @@
 :toc-title: 目录
 :toclevels: 2
 
-= 冷海军简历
+= 简历:冷海军
 
 include::com/base.adoc[基本信息]
 

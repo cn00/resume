@@ -7,7 +7,7 @@
 - 熟悉移动平台 `iOS`/`Android` 游戏应用开发, 有丰富的跨平台接口设计经验;
 - 对操作系统有较深入的理解, 熟悉 `Ubuntu/Debian/Alpine/Termux` 等 `Linux/Docker` 环境编程;
 - 熟悉 `MySQL`/`NGINX`/`Redis`/`SpringBoot`/`MQ(MQTT,RabbitMQ)` 等服务端技术;
-- 熟练阅读英文技术网站博客, 如: stack overflow;
+- 熟练阅读英文技术网站博客, 如: stack overflow, 与英语母语同事IM/邮件沟通无障碍;
 - 擅长工具脚本开发 `shell`/`sed`/`awk`, 熟练各种数据格式的转换;
 - 具有快速学习阅读分析代码能力, 能够快速理解大型工程架构, 迅速参与到实际的开发工作;
 - 具有丰富的开源项目组件使用经验, 根据项目需求选取合适的组件进行二次开发;
