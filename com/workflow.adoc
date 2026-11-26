@@ -7,9 +7,13 @@
 ^| 公司
 ^| 职位
 
-| 2022/11--
+| 2026/01--
+| 飞利浦投资（上海）有限公司
+| 全栈工程师(java/python/terraform)
+
+| 2022/11--2026/01
 | 施乐辉医用产品国际贸易（上海）有限公司
-| 软件开发工程师(java/python/terraform)
+| 全栈工程师(java/python/terraform)
 
 | 2021/12--2022/04
 | 上海炘璞电子有限公司
@@ -38,7 +42,8 @@
 
 == 项目经历
 
-include::7-snn.adoc[]
+include::7-ph.adoc[]
+include::6-snn.adoc[]
 // include::6-snn.adoc[]
 include::5-thingp.adoc[]
 include::4-yaoji.adoc[]
