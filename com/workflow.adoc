@@ -35,3 +35,13 @@
 | 喀什第二中学
 | 中学信息技术课教师
 |===
+
+== 项目经历
+
+include::7-snn.adoc[]
+// include::6-snn.adoc[]
+include::5-thingp.adoc[]
+include::4-yaoji.adoc[]
+include::3-bilibili.adoc[]
+include::2-mengguo.adoc[]
+include::1-moba.adoc[]

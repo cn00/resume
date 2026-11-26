@@ -9,9 +9,11 @@
 - 熟悉 `MySQL`/`NGINX`/`Redis`/`SpringBoot`/`MQ(MQTT,RabbitMQ)` 等服务端技术;
 - 熟练阅读英文技术网站博客, 如: stack overflow, 与英语母语同事IM/邮件沟通无障碍;
 - 擅长工具脚本开发 `shell`/`sed`/`awk`, 熟练各种数据格式的转换;
-- 具有快速学习阅读分析代码能力, 能够快速理解大型工程架构, 迅速参与到实际的开发工作;
+- 擅长探索未知领域, 通过实践摸索找到解决问题的方法, 具有快速学习阅读分析代码能力, 能够快速理解大型工程架构, 迅速参与到实际的开发工作;
 - 具有丰富的开源项目组件使用经验, 根据项目需求选取合适的组件进行二次开发;
-- 积极参与开源项目, 如腾讯开源热更新方案
+- 积极参与开源项目
+    . duckdb odata 插件作者 https://duckdb.org/community_extensions/extensions/odata.html[DuckDB官网] / https://github.com/cn00/duckdb-odata[GitHub]
+    . 如客户端代码热更新方案贡献者
     https://github.com/Tencent/xlua.git[XLua] /
     https://github.com/Tencent/InjectFix.git[InjectFix]
 
